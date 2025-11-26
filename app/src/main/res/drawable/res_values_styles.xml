@@ -1,0 +1,10 @@
+<style android:name="CalcKey"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:name="android:layout_width">0dp</item>
+    <item android:name="android:layout_height">65dp</item>
+    <item android:name="android:layout_weight">1</item>
+    <item android:name="android:textColor">@android:color/white</item>
+    <item android:name="android:textSize">22sp</item>
+    <item android:name="android:background">@drawable/btn_style</item>
+    <item android:name="android:layout_margin">6dp</item>
+</style>
